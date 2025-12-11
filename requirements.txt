@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+sentence-transformers
+numpy
+google-generativeai
+ollama
+python-dotenv
+pydantic
+requests
+
